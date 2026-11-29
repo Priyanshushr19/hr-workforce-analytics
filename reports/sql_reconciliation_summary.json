@@ -1,0 +1,135 @@
+{
+  "sql_engine": "DuckDB 2.0.1",
+  "all_checks_passed": true,
+  "overall_checks": {
+    "total_employees_match": true,
+    "resigned_employees_match": true,
+    "overall_resignation_share_match": true,
+    "avg_monthly_salary_match": true,
+    "median_monthly_salary_match": true
+  },
+  "pandas_overall": {
+    "total_employees": 100000,
+    "resigned_employees": 10010,
+    "overall_resignation_share_pct": 10.01,
+    "avg_monthly_salary": 6403.21,
+    "median_monthly_salary": 6500.0
+  },
+  "sql_overall": {
+    "total_employees": 100000,
+    "resigned_employees": 10010,
+    "overall_resignation_share_pct": 10.01,
+    "avg_monthly_salary": 6403.21,
+    "median_monthly_salary": 6500.0
+  },
+  "department_reconciliation": [
+    {
+      "department": "Customer Support",
+      "headcount_pd": 11116,
+      "headcount_sql": 11116,
+      "resigned_pd": 1098,
+      "resigned_sql": 1098,
+      "share_pct_pd": 9.8777,
+      "share_pct_sql": 9.8777,
+      "avg_salary_pd": 6403.88,
+      "avg_salary_sql": 6403.88,
+      "all_matched": true
+    },
+    {
+      "department": "Engineering",
+      "headcount_pd": 10956,
+      "headcount_sql": 10956,
+      "resigned_pd": 1057,
+      "resigned_sql": 1057,
+      "share_pct_pd": 9.6477,
+      "share_pct_sql": 9.6477,
+      "avg_salary_pd": 6417.25,
+      "avg_salary_sql": 6417.25,
+      "all_matched": true
+    },
+    {
+      "department": "Finance",
+      "headcount_pd": 11200,
+      "headcount_sql": 11200,
+      "resigned_pd": 1180,
+      "resigned_sql": 1180,
+      "share_pct_pd": 10.5357,
+      "share_pct_sql": 10.5357,
+      "avg_salary_pd": 6398.58,
+      "avg_salary_sql": 6398.58,
+      "all_matched": true
+    },
+    {
+      "department": "HR",
+      "headcount_pd": 10960,
+      "headcount_sql": 10960,
+      "resigned_pd": 1125,
+      "resigned_sql": 1125,
+      "share_pct_pd": 10.2646,
+      "share_pct_sql": 10.2646,
+      "avg_salary_pd": 6400.36,
+      "avg_salary_sql": 6400.36,
+      "all_matched": true
+    },
+    {
+      "department": "IT",
+      "headcount_pd": 11131,
+      "headcount_sql": 11131,
+      "resigned_pd": 1064,
+      "resigned_sql": 1064,
+      "share_pct_pd": 9.5589,
+      "share_pct_sql": 9.5589,
+      "avg_salary_pd": 6414.6,
+      "avg_salary_sql": 6414.6,
+      "all_matched": true
+    },
+    {
+      "department": "Legal",
+      "headcount_pd": 11118,
+      "headcount_sql": 11118,
+      "resigned_pd": 1136,
+      "resigned_sql": 1136,
+      "share_pct_pd": 10.2177,
+      "share_pct_sql": 10.2177,
+      "avg_salary_pd": 6391.28,
+      "avg_salary_sql": 6391.28,
+      "all_matched": true
+    },
+    {
+      "department": "Marketing",
+      "headcount_pd": 11216,
+      "headcount_sql": 11216,
+      "resigned_pd": 1125,
+      "resigned_sql": 1125,
+      "share_pct_pd": 10.0303,
+      "share_pct_sql": 10.0303,
+      "avg_salary_pd": 6377.86,
+      "avg_salary_sql": 6377.86,
+      "all_matched": true
+    },
+    {
+      "department": "Operations",
+      "headcount_pd": 11181,
+      "headcount_sql": 11181,
+      "resigned_pd": 1121,
+      "resigned_sql": 1121,
+      "share_pct_pd": 10.0259,
+      "share_pct_sql": 10.0259,
+      "avg_salary_pd": 6412.31,
+      "avg_salary_sql": 6412.31,
+      "all_matched": true
+    },
+    {
+      "department": "Sales",
+      "headcount_pd": 11122,
+      "headcount_sql": 11122,
+      "resigned_pd": 1104,
+      "resigned_sql": 1104,
+      "share_pct_pd": 9.9263,
+      "share_pct_sql": 9.9263,
+      "avg_salary_pd": 6413.15,
+      "avg_salary_sql": 6413.15,
+      "all_matched": true
+    }
+  ]
+}

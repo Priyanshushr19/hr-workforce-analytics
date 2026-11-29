@@ -1,0 +1,7 @@
+tenure_group,promotions,headcount,avg_monthly_salary,avg_performance_score,resigned_count,resignation_share_pct
+Tenured (years_at_company >= 1),0,29977,6407.41,3.005,2999.0,10.0043
+Tenured (years_at_company >= 1),1,30017,6405.68,2.989,2996.0,9.981
+Tenured (years_at_company >= 1),2,29923,6397.08,2.992,3028.0,10.1193
+Zero Tenure (years_at_company = 0),0,3319,6385.58,3.014,345.0,10.3947
+Zero Tenure (years_at_company = 0),1,3419,6405.62,2.963,347.0,10.1492
+Zero Tenure (years_at_company = 0),2,3345,6413.29,3.008,295.0,8.8191

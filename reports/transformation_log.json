@@ -1,0 +1,173 @@
+{
+  "executed_at_utc": "2026-11-26T10:25:59.304057+00:00",
+  "raw_path": "data\\raw\\Extended_Employee_Performance_and_Productivity_Data.csv",
+  "raw_sha256_verified": "2b1e07caf58e7678a780d428c1a8893a95d9c4a556134fd8e7368db5ed596cdb",
+  "processed_path": "data\\processed\\employee_workforce_cleaned.csv",
+  "processed_sha256": "6616b72f5f5c9d2ceaa23e51f15dbbb6c586a0770d407b0cb7331291840df9af",
+  "raw_shape": {
+    "rows": 100000,
+    "columns": 20
+  },
+  "clean_shape": {
+    "rows": 100000,
+    "columns": 24
+  },
+  "column_rename_map": {
+    "Employee_ID": "employee_id",
+    "Department": "department",
+    "Gender": "gender",
+    "Age": "age",
+    "Job_Title": "job_title",
+    "Hire_Date": "hire_date",
+    "Years_At_Company": "years_at_company",
+    "Education_Level": "education_level",
+    "Performance_Score": "performance_score",
+    "Monthly_Salary": "monthly_salary",
+    "Work_Hours_Per_Week": "work_hours_per_week",
+    "Projects_Handled": "projects_handled",
+    "Overtime_Hours": "overtime_hours",
+    "Sick_Days": "sick_days",
+    "Remote_Work_Frequency": "remote_work_frequency",
+    "Team_Size": "team_size",
+    "Training_Hours": "training_hours",
+    "Promotions": "promotions",
+    "Employee_Satisfaction_Score": "employee_satisfaction_score",
+    "Resigned": "resigned"
+  },
+  "final_columns": [
+    {
+      "name": "employee_id",
+      "dtype": "int64"
+    },
+    {
+      "name": "department",
+      "dtype": "str"
+    },
+    {
+      "name": "gender",
+      "dtype": "str"
+    },
+    {
+      "name": "age",
+      "dtype": "int64"
+    },
+    {
+      "name": "job_title",
+      "dtype": "str"
+    },
+    {
+      "name": "hire_date",
+      "dtype": "str"
+    },
+    {
+      "name": "years_at_company",
+      "dtype": "int64"
+    },
+    {
+      "name": "education_level",
+      "dtype": "str"
+    },
+    {
+      "name": "performance_score",
+      "dtype": "int64"
+    },
+    {
+      "name": "monthly_salary",
+      "dtype": "int64"
+    },
+    {
+      "name": "work_hours_per_week",
+      "dtype": "int64"
+    },
+    {
+      "name": "projects_handled",
+      "dtype": "int64"
+    },
+    {
+      "name": "overtime_hours",
+      "dtype": "int64"
+    },
+    {
+      "name": "sick_days",
+      "dtype": "int64"
+    },
+    {
+      "name": "remote_work_frequency",
+      "dtype": "int64"
+    },
+    {
+      "name": "team_size",
+      "dtype": "int64"
+    },
+    {
+      "name": "training_hours",
+      "dtype": "int64"
+    },
+    {
+      "name": "promotions",
+      "dtype": "int64"
+    },
+    {
+      "name": "employee_satisfaction_score",
+      "dtype": "float64"
+    },
+    {
+      "name": "resigned",
+      "dtype": "bool"
+    },
+    {
+      "name": "hire_year",
+      "dtype": "int64"
+    },
+    {
+      "name": "implied_age_at_hire",
+      "dtype": "int64"
+    },
+    {
+      "name": "flag_implausible_hire_age",
+      "dtype": "bool"
+    },
+    {
+      "name": "flag_promo_at_zero_tenure",
+      "dtype": "bool"
+    }
+  ],
+  "transformations": [
+    {
+      "step": 1,
+      "action": "standardize_column_names",
+      "details": "Renamed 20 source columns from Pascal_Snake_Case to snake_case.",
+      "rows_affected": 100000
+    },
+    {
+      "step": 2,
+      "action": "missing_and_placeholder_audit",
+      "details": "Normalized whitespace on string columns and checked for placeholder tokens (['', '-', '?', 'n/a', 'na', 'nan', 'none', 'null', 'unknown']); converted=0, remaining_nulls=0.",
+      "rows_affected": 0
+    },
+    {
+      "step": 3,
+      "action": "standardize_and_validate_categoricals",
+      "details": "Validated department, gender, job_title, and education_level against canonical sets; 0 unexpected values.",
+      "rows_affected": 0
+    },
+    {
+      "step": 4,
+      "action": "duplicate_verification",
+      "details": "Checked exact row duplicates (0) and duplicate employee_id (0); 0 rows removed.",
+      "rows_affected": 0
+    },
+    {
+      "step": 5,
+      "action": "enforce_data_types_and_date_precision",
+      "details": "Stripped constant synthetic time suffix (08:03:05.556036) from hire_date -> YYYY-MM-DD; cast monthly_salary from float64 to lossless int64; enforced integer, float64(2dp), and bool types.",
+      "rows_affected": 100000
+    },
+    {
+      "step": 6,
+      "action": "add_non_destructive_audit_and_cohort_columns",
+      "details": "Retained all 100,000 rows (0 IQR outliers removed). Added hire_year, implied_age_at_hire, flag_implausible_hire_age (3784 True), and flag_promo_at_zero_tenure (6764 True) for transparent filtering.",
+      "rows_affected": 100000
+    }
+  ]
+}

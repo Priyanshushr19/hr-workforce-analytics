@@ -1,0 +1,12 @@
+years_at_company,headcount,workforce_share_pct,resigned_count,resignation_share_pct,sample_size_note
+0,10083,10.083,987.0,9.7888,Full-year bucket
+1,10018,10.018,1046.0,10.4412,Full-year bucket
+2,10272,10.272,988.0,9.6184,Full-year bucket
+3,9935,9.935,1025.0,10.3171,Full-year bucket
+4,10103,10.103,1008.0,9.9772,Full-year bucket
+5,9892,9.892,971.0,9.816,Full-year bucket
+6,10068,10.068,981.0,9.7437,Full-year bucket
+7,9892,9.892,992.0,10.0283,Full-year bucket
+8,9961,9.961,1056.0,10.6013,Full-year bucket
+9,9732,9.732,949.0,9.7513,Full-year bucket
+10,44,0.044,7.0,15.9091,Small-sample boundary artifact (n < 100)

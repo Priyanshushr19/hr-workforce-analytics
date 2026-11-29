@@ -1,0 +1,208 @@
+{
+  "raw_record_count": 100000,
+  "raw_column_count": 20,
+  "clean_record_count": 100000,
+  "clean_column_count": 24,
+  "duplicates": {
+    "raw_exact_row_duplicates": 0,
+    "raw_employee_id_duplicates": 0,
+    "clean_exact_row_duplicates": 0,
+    "clean_employee_id_duplicates": 0
+  },
+  "missing_values": {
+    "raw_total_missing": 0,
+    "clean_total_missing": 0,
+    "raw_by_column": {
+      "Employee_ID": 0,
+      "Department": 0,
+      "Gender": 0,
+      "Age": 0,
+      "Job_Title": 0,
+      "Hire_Date": 0,
+      "Years_At_Company": 0,
+      "Education_Level": 0,
+      "Performance_Score": 0,
+      "Monthly_Salary": 0,
+      "Work_Hours_Per_Week": 0,
+      "Projects_Handled": 0,
+      "Overtime_Hours": 0,
+      "Sick_Days": 0,
+      "Remote_Work_Frequency": 0,
+      "Team_Size": 0,
+      "Training_Hours": 0,
+      "Promotions": 0,
+      "Employee_Satisfaction_Score": 0,
+      "Resigned": 0
+    },
+    "clean_by_column": {
+      "employee_id": 0,
+      "department": 0,
+      "gender": 0,
+      "age": 0,
+      "job_title": 0,
+      "hire_date": 0,
+      "years_at_company": 0,
+      "education_level": 0,
+      "performance_score": 0,
+      "monthly_salary": 0,
+      "work_hours_per_week": 0,
+      "projects_handled": 0,
+      "overtime_hours": 0,
+      "sick_days": 0,
+      "remote_work_frequency": 0,
+      "team_size": 0,
+      "training_hours": 0,
+      "promotions": 0,
+      "employee_satisfaction_score": 0,
+      "resigned": 0,
+      "hire_year": 0,
+      "implied_age_at_hire": 0,
+      "flag_implausible_hire_age": 0,
+      "flag_promo_at_zero_tenure": 0
+    }
+  },
+  "integrity_checks": {
+    "row_count_preserved": true,
+    "resigned_count_exact_match": true,
+    "monthly_salary_sum_exact_match": true,
+    "zero_clean_missing_values": true,
+    "zero_clean_id_duplicates": true,
+    "raw_sha256_intact": true
+  },
+  "transformations": [
+    {
+      "step": 1,
+      "action": "standardize_column_names",
+      "details": "Renamed 20 source columns from Pascal_Snake_Case to snake_case.",
+      "rows_affected": 100000
+    },
+    {
+      "step": 2,
+      "action": "missing_and_placeholder_audit",
+      "details": "Normalized whitespace on string columns and checked for placeholder tokens (['', '-', '?', 'n/a', 'na', 'nan', 'none', 'null', 'unknown']); converted=0, remaining_nulls=0.",
+      "rows_affected": 0
+    },
+    {
+      "step": 3,
+      "action": "standardize_and_validate_categoricals",
+      "details": "Validated department, gender, job_title, and education_level against canonical sets; 0 unexpected values.",
+      "rows_affected": 0
+    },
+    {
+      "step": 4,
+      "action": "duplicate_verification",
+      "details": "Checked exact row duplicates (0) and duplicate employee_id (0); 0 rows removed.",
+      "rows_affected": 0
+    },
+    {
+      "step": 5,
+      "action": "enforce_data_types_and_date_precision",
+      "details": "Stripped constant synthetic time suffix (08:03:05.556036) from hire_date -> YYYY-MM-DD; cast monthly_salary from float64 to lossless int64; enforced integer, float64(2dp), and bool types.",
+      "rows_affected": 100000
+    },
+    {
+      "step": 6,
+      "action": "add_non_destructive_audit_and_cohort_columns",
+      "details": "Retained all 100,000 rows (0 IQR outliers removed). Added hire_year, implied_age_at_hire, flag_implausible_hire_age (3784 True), and flag_promo_at_zero_tenure (6764 True) for transparent filtering.",
+      "rows_affected": 100000
+    }
+  ],
+  "final_columns": [
+    {
+      "name": "employee_id",
+      "dtype": "int64"
+    },
+    {
+      "name": "department",
+      "dtype": "str"
+    },
+    {
+      "name": "gender",
+      "dtype": "str"
+    },
+    {
+      "name": "age",
+      "dtype": "int64"
+    },
+    {
+      "name": "job_title",
+      "dtype": "str"
+    },
+    {
+      "name": "hire_date",
+      "dtype": "str"
+    },
+    {
+      "name": "years_at_company",
+      "dtype": "int64"
+    },
+    {
+      "name": "education_level",
+      "dtype": "str"
+    },
+    {
+      "name": "performance_score",
+      "dtype": "int64"
+    },
+    {
+      "name": "monthly_salary",
+      "dtype": "int64"
+    },
+    {
+      "name": "work_hours_per_week",
+      "dtype": "int64"
+    },
+    {
+      "name": "projects_handled",
+      "dtype": "int64"
+    },
+    {
+      "name": "overtime_hours",
+      "dtype": "int64"
+    },
+    {
+      "name": "sick_days",
+      "dtype": "int64"
+    },
+    {
+      "name": "remote_work_frequency",
+      "dtype": "int64"
+    },
+    {
+      "name": "team_size",
+      "dtype": "int64"
+    },
+    {
+      "name": "training_hours",
+      "dtype": "int64"
+    },
+    {
+      "name": "promotions",
+      "dtype": "int64"
+    },
+    {
+      "name": "employee_satisfaction_score",
+      "dtype": "float64"
+    },
+    {
+      "name": "resigned",
+      "dtype": "bool"
+    },
+    {
+      "name": "hire_year",
+      "dtype": "int64"
+    },
+    {
+      "name": "implied_age_at_hire",
+      "dtype": "int64"
+    },
+    {
+      "name": "flag_implausible_hire_age",
+      "dtype": "bool"
+    },
+    {
+      "name": "flag_promo_at_zero_tenure",
+      "dtype": "bool"
+    }
+  ]
+}

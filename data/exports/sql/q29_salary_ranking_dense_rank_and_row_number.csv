@@ -1,0 +1,28 @@
+salary_rank,salary_dense_rank,department,dept_avg_salary,dept_emp_rn,employee_id,job_title,performance_score,monthly_salary
+1,1,Engineering,6417.25,1,219,Engineer,5,9000
+1,1,Engineering,6417.25,2,411,Engineer,5,9000
+1,1,Engineering,6417.25,3,575,Manager,5,9000
+2,2,IT,6414.6,1,119,Manager,5,9000
+2,2,IT,6414.6,2,323,Manager,5,9000
+2,2,IT,6414.6,3,628,Engineer,5,9000
+3,3,Sales,6413.15,1,22,Manager,5,9000
+3,3,Sales,6413.15,2,226,Manager,5,9000
+3,3,Sales,6413.15,3,387,Manager,5,9000
+4,4,Operations,6412.31,1,289,Manager,5,9000
+4,4,Operations,6412.31,2,438,Manager,5,9000
+4,4,Operations,6412.31,3,456,Manager,5,9000
+5,5,Customer Support,6403.88,1,138,Manager,5,9000
+5,5,Customer Support,6403.88,2,184,Manager,5,9000
+5,5,Customer Support,6403.88,3,364,Engineer,5,9000
+6,6,HR,6400.36,1,36,Engineer,5,9000
+6,6,HR,6400.36,2,40,Engineer,5,9000
+6,6,HR,6400.36,3,227,Engineer,5,9000
+7,7,Finance,6398.58,1,343,Manager,5,9000
+7,7,Finance,6398.58,2,629,Manager,5,9000
+7,7,Finance,6398.58,3,825,Engineer,5,9000
+8,8,Legal,6391.28,1,117,Manager,5,9000
+8,8,Legal,6391.28,2,196,Engineer,5,9000
+8,8,Legal,6391.28,3,230,Engineer,5,9000
+9,9,Marketing,6377.86,1,273,Manager,5,9000
+9,9,Marketing,6377.86,2,605,Engineer,5,9000
+9,9,Marketing,6377.86,3,878,Manager,5,9000

@@ -1,0 +1,13 @@
+gender,education_level,headcount,workforce_share_pct,avg_age,avg_monthly_salary
+Female,Bachelor,24138,24.14,41.03,6406.03
+Female,High School,14299,14.3,40.97,6405.6
+Female,Master,7127,7.13,41.12,6395.82
+Female,PhD,2437,2.44,41.21,6417.87
+Male,Bachelor,23902,23.9,41.01,6391.39
+Male,High School,14516,14.52,41.06,6394.83
+Male,Master,7195,7.2,40.92,6429.56
+Male,PhD,2418,2.42,41.42,6437.76
+Other,Bachelor,2001,2.0,40.83,6390.65
+Other,High School,1189,1.19,40.98,6379.52
+Other,Master,582,0.58,41.38,6532.56
+Other,PhD,196,0.2,41.19,6525.0

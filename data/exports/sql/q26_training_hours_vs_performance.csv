@@ -1,0 +1,5 @@
+training_hours_band,headcount,avg_performance_score,avg_projects_handled,avg_promotions,resignation_share_pct
+00-24 hrs,24808,2.9957,24.27,1.0015,9.7146
+25-49 hrs,25331,2.986,24.6,0.9962,10.1891
+50-74 hrs,24720,3.0006,24.44,0.9989,10.1133
+75-99 hrs,25141,2.9996,24.42,1.0023,10.0195

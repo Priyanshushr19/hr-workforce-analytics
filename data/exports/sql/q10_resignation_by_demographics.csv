@@ -1,0 +1,13 @@
+gender,education_level,headcount,resigned_count,resignation_share_pct
+Female,PhD,2437,290.0,11.8999
+Female,High School,14299,1465.0,10.2455
+Female,Bachelor,24138,2365.0,9.7978
+Female,Master,7127,696.0,9.7657
+Male,Bachelor,23902,2442.0,10.2167
+Male,Master,7195,722.0,10.0347
+Male,High School,14516,1428.0,9.8374
+Male,PhD,2418,215.0,8.8916
+Other,Master,582,69.0,11.8557
+Other,Bachelor,2001,196.0,9.7951
+Other,High School,1189,106.0,8.9151
+Other,PhD,196,16.0,8.1633

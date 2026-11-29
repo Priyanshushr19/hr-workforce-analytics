@@ -1,0 +1,10 @@
+department,headcount,mean_satisfaction,median_satisfaction,avg_work_hours_per_week,avg_overtime_hours,avg_sick_days
+Operations,11181,3.0259,3.03,44.97,14.52,6.97
+IT,11131,3.0232,3.03,44.93,14.67,6.99
+Finance,11200,3.004,2.99,44.89,14.34,7.08
+Engineering,10956,3.0029,2.99,45.07,14.59,7.02
+HR,10960,2.9951,3.02,44.93,14.58,7.04
+Marketing,11216,2.9941,2.98,44.89,14.48,6.97
+Sales,11122,2.9933,2.99,45.01,14.51,7.01
+Legal,11118,2.985,2.98,45.01,14.55,6.94
+Customer Support,11116,2.968,2.96,44.91,14.38,7.06

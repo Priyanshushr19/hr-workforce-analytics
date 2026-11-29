@@ -1,0 +1,6 @@
+workload_quintile,headcount,min_combined_hours,max_combined_hours,avg_satisfaction_score,resigned_count,resignation_share_pct,prev_quintile_resignation_share_pct,resignation_share_rank
+1,20000,30,48,3.0029,1966.0,9.83,,4
+2,20000,48,56,2.9828,1934.0,9.67,9.83,5
+3,20000,56,63,3.0082,2099.0,10.495,9.67,1
+4,20000,63,71,3.0067,2034.0,10.17,10.495,2
+5,20000,71,89,2.9948,1977.0,9.885,10.17,3

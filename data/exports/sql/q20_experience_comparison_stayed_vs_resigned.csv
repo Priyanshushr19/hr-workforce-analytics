@@ -1,0 +1,10 @@
+department,active_avg_years,resigned_avg_years,tenure_diff_resigned_minus_active,active_avg_age,resigned_avg_age
+Customer Support,4.47,4.648,0.178,40.96,40.86
+Engineering,4.49,4.477,-0.013,41.07,41.57
+Finance,4.478,4.509,0.031,41.01,41.07
+HR,4.479,4.43,-0.049,40.89,41.76
+IT,4.439,4.411,-0.028,41.03,41.56
+Legal,4.482,4.357,-0.125,40.99,40.9
+Marketing,4.502,4.526,0.024,41.13,41.14
+Operations,4.471,4.495,0.024,41.16,40.76
+Sales,4.467,4.492,0.025,40.9,40.75

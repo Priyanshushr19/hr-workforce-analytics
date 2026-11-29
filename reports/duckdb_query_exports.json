@@ -1,0 +1,194 @@
+[
+  {
+    "query_id": "q01_workforce_summary_totals",
+    "rows": 1,
+    "columns": 9,
+    "csv_path": "data\\exports\\sql\\q01_workforce_summary_totals.csv"
+  },
+  {
+    "query_id": "q02_workforce_by_department",
+    "rows": 9,
+    "columns": 7,
+    "csv_path": "data\\exports\\sql\\q02_workforce_by_department.csv"
+  },
+  {
+    "query_id": "q03_workforce_by_job_role",
+    "rows": 7,
+    "columns": 6,
+    "csv_path": "data\\exports\\sql\\q03_workforce_by_job_role.csv"
+  },
+  {
+    "query_id": "q04_demographic_distribution_gender_education",
+    "rows": 12,
+    "columns": 6,
+    "csv_path": "data\\exports\\sql\\q04_demographic_distribution_gender_education.csv"
+  },
+  {
+    "query_id": "q05_demographic_age_bands_and_remote",
+    "rows": 20,
+    "columns": 4,
+    "csv_path": "data\\exports\\sql\\q05_demographic_age_bands_and_remote.csv"
+  },
+  {
+    "query_id": "q06_overall_resignation_share_and_plausible_comparison",
+    "rows": 2,
+    "columns": 4,
+    "csv_path": "data\\exports\\sql\\q06_overall_resignation_share_and_plausible_comparison.csv"
+  },
+  {
+    "query_id": "q07_resignation_by_department",
+    "rows": 9,
+    "columns": 6,
+    "csv_path": "data\\exports\\sql\\q07_resignation_by_department.csv"
+  },
+  {
+    "query_id": "q08_resignation_by_job_role",
+    "rows": 7,
+    "columns": 6,
+    "csv_path": "data\\exports\\sql\\q08_resignation_by_job_role.csv"
+  },
+  {
+    "query_id": "q09_resignation_by_work_hours_and_overtime",
+    "rows": 9,
+    "columns": 5,
+    "csv_path": "data\\exports\\sql\\q09_resignation_by_work_hours_and_overtime.csv"
+  },
+  {
+    "query_id": "q10_resignation_by_demographics",
+    "rows": 12,
+    "columns": 5,
+    "csv_path": "data\\exports\\sql\\q10_resignation_by_demographics.csv"
+  },
+  {
+    "query_id": "q11_resignation_by_remote_work_frequency",
+    "rows": 5,
+    "columns": 5,
+    "csv_path": "data\\exports\\sql\\q11_resignation_by_remote_work_frequency.csv"
+  },
+  {
+    "query_id": "q12_overall_salary_mean_and_median",
+    "rows": 1,
+    "columns": 6,
+    "csv_path": "data\\exports\\sql\\q12_overall_salary_mean_and_median.csv"
+  },
+  {
+    "query_id": "q13_salary_distribution_by_role",
+    "rows": 7,
+    "columns": 8,
+    "csv_path": "data\\exports\\sql\\q13_salary_distribution_by_role.csv"
+  },
+  {
+    "query_id": "q14_salary_stayed_vs_resigned",
+    "rows": 14,
+    "columns": 5,
+    "csv_path": "data\\exports\\sql\\q14_salary_stayed_vs_resigned.csv"
+  },
+  {
+    "query_id": "q15_salary_quartile_analysis",
+    "rows": 4,
+    "columns": 9,
+    "csv_path": "data\\exports\\sql\\q15_salary_quartile_analysis.csv"
+  },
+  {
+    "query_id": "q16_compensation_by_department",
+    "rows": 9,
+    "columns": 6,
+    "csv_path": "data\\exports\\sql\\q16_compensation_by_department.csv"
+  },
+  {
+    "query_id": "q17_salary_formula_verification",
+    "rows": 1,
+    "columns": 3,
+    "csv_path": "data\\exports\\sql\\q17_salary_formula_verification.csv"
+  },
+  {
+    "query_id": "q18_tenure_year_distribution",
+    "rows": 11,
+    "columns": 6,
+    "csv_path": "data\\exports\\sql\\q18_tenure_year_distribution.csv"
+  },
+  {
+    "query_id": "q19_tenure_band_analysis",
+    "rows": 4,
+    "columns": 7,
+    "csv_path": "data\\exports\\sql\\q19_tenure_band_analysis.csv"
+  },
+  {
+    "query_id": "q20_experience_comparison_stayed_vs_resigned",
+    "rows": 9,
+    "columns": 6,
+    "csv_path": "data\\exports\\sql\\q20_experience_comparison_stayed_vs_resigned.csv"
+  },
+  {
+    "query_id": "q21_promotion_analysis_and_zero_tenure_audit",
+    "rows": 6,
+    "columns": 7,
+    "csv_path": "data\\exports\\sql\\q21_promotion_analysis_and_zero_tenure_audit.csv"
+  },
+  {
+    "query_id": "q22_hire_cohort_comparisons",
+    "rows": 11,
+    "columns": 7,
+    "csv_path": "data\\exports\\sql\\q22_hire_cohort_comparisons.csv"
+  },
+  {
+    "query_id": "q23_implausible_hire_age_audit",
+    "rows": 11,
+    "columns": 5,
+    "csv_path": "data\\exports\\sql\\q23_implausible_hire_age_audit.csv"
+  },
+  {
+    "query_id": "q24_satisfaction_stayed_vs_resigned",
+    "rows": 4,
+    "columns": 6,
+    "csv_path": "data\\exports\\sql\\q24_satisfaction_stayed_vs_resigned.csv"
+  },
+  {
+    "query_id": "q25_performance_score_distribution",
+    "rows": 5,
+    "columns": 8,
+    "csv_path": "data\\exports\\sql\\q25_performance_score_distribution.csv"
+  },
+  {
+    "query_id": "q26_training_hours_vs_performance",
+    "rows": 4,
+    "columns": 6,
+    "csv_path": "data\\exports\\sql\\q26_training_hours_vs_performance.csv"
+  },
+  {
+    "query_id": "q27_department_satisfaction_and_workload",
+    "rows": 9,
+    "columns": 7,
+    "csv_path": "data\\exports\\sql\\q27_department_satisfaction_and_workload.csv"
+  },
+  {
+    "query_id": "q28_department_role_matrix_cte_conditional_agg",
+    "rows": 63,
+    "columns": 7,
+    "csv_path": "data\\exports\\sql\\q28_department_role_matrix_cte_conditional_agg.csv"
+  },
+  {
+    "query_id": "q29_salary_ranking_dense_rank_and_row_number",
+    "rows": 27,
+    "columns": 9,
+    "csv_path": "data\\exports\\sql\\q29_salary_ranking_dense_rank_and_row_number.csv"
+  },
+  {
+    "query_id": "q30_above_role_avg_salary_subquery_and_window",
+    "rows": 14,
+    "columns": 6,
+    "csv_path": "data\\exports\\sql\\q30_above_role_avg_salary_subquery_and_window.csv"
+  },
+  {
+    "query_id": "q31_hire_cohort_lag_lead_trends",
+    "rows": 11,
+    "columns": 9,
+    "csv_path": "data\\exports\\sql\\q31_hire_cohort_lag_lead_trends.csv"
+  },
+  {
+    "query_id": "q32_workload_ntile_quintiles_and_lag",
+    "rows": 5,
+    "columns": 9,
+    "csv_path": "data\\exports\\sql\\q32_workload_ntile_quintiles_and_lag.csv"
+  }
+]

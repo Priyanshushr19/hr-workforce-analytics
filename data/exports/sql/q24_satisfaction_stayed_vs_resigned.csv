@@ -1,0 +1,5 @@
+satisfaction_band,headcount,active_count,resigned_count,resignation_share_pct,mean_satisfaction
+1.00-1.99 (Low),24653,22184.0,2469.0,10.015,1.4977
+2.00-2.99 (Below Avg),25308,22768.0,2540.0,10.0364,2.4949
+3.00-3.99 (Above Avg),25044,22518.0,2526.0,10.0862,3.4934
+4.00-5.00 (High),24995,22520.0,2475.0,9.902,4.4952

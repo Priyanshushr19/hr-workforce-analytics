@@ -1,0 +1,15 @@
+job_title,employment_status,headcount,mean_monthly_salary,median_monthly_salary
+Analyst,Active,12811,5198.03,5200.0
+Analyst,Resigned,1450,5176.28,5200.0
+Consultant,Active,12780,7147.63,7150.0
+Consultant,Resigned,1430,7191.92,7150.0
+Developer,Active,12784,6492.53,6500.0
+Developer,Resigned,1411,6468.46,6500.0
+Engineer,Active,12824,7803.28,7800.0
+Engineer,Resigned,1393,7762.96,7800.0
+Manager,Active,12855,7800.23,7800.0
+Manager,Resigned,1470,7781.63,7800.0
+Specialist,Active,13080,5855.57,5850.0
+Specialist,Resigned,1427,5853.15,5850.0
+Technician,Active,12856,4543.9,4550.0
+Technician,Resigned,1429,4556.37,4550.0

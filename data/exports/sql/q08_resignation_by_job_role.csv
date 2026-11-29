@@ -1,0 +1,8 @@
+job_title,headcount,active_count,resigned_count,resignation_share_pct,diff_vs_company_pp
+Manager,14325,12855.0,1470.0,10.2618,0.2518
+Analyst,14261,12811.0,1450.0,10.1676,0.1576
+Consultant,14210,12780.0,1430.0,10.0633,0.0533
+Technician,14285,12856.0,1429.0,10.0035,-0.0065
+Developer,14195,12784.0,1411.0,9.9401,-0.0699
+Specialist,14507,13080.0,1427.0,9.8366,-0.1734
+Engineer,14217,12824.0,1393.0,9.7981,-0.2119

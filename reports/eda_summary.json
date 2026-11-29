@@ -1,0 +1,13 @@
+{
+  "total_employees": 100000,
+  "active_employees": 89990,
+  "resigned_employees": 10010,
+  "overall_resignation_share_pct": 10.01,
+  "mean_salary": 6403.21,
+  "median_salary": 6500.0,
+  "mean_satisfaction": 2.9991,
+  "mean_age": 41.03,
+  "mean_tenure": 4.48,
+  "flag_implausible_hire_age_count": 3784,
+  "flag_promo_at_zero_tenure_count": 6764
+}

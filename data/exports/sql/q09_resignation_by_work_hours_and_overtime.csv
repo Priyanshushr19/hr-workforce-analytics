@@ -1,0 +1,10 @@
+weekly_hours_band,overtime_band,headcount,resigned_count,resignation_share_pct
+30-39 hrs/wk,0 hrs,1062,99.0,9.322
+30-39 hrs/wk,1-14 hrs,15336,1503.0,9.8005
+30-39 hrs/wk,15-29 hrs,16061,1661.0,10.3418
+40-49 hrs/wk,0 hrs,1114,111.0,9.9641
+40-49 hrs/wk,1-14 hrs,14920,1455.0,9.752
+40-49 hrs/wk,15-29 hrs,16205,1650.0,10.182
+50-60 hrs/wk,0 hrs,1150,111.0,9.6522
+50-60 hrs/wk,1-14 hrs,16354,1649.0,10.0832
+50-60 hrs/wk,15-29 hrs,17798,1771.0,9.9506

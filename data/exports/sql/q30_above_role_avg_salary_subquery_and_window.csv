@@ -1,0 +1,15 @@
+job_title,relative_pay_tier,headcount,avg_monthly_salary,resigned_count,resignation_share_pct
+Analyst,Above Role Mean,8512,5597.46,845.0,9.9272
+Analyst,At or Below Role Mean,5749,4601.15,605.0,10.5236
+Consultant,Above Role Mean,5713,7979.28,606.0,10.6074
+Consultant,At or Below Role Mean,8497,6595.92,824.0,9.6975
+Developer,Above Role Mean,8463,6994.33,824.0,9.7365
+Developer,At or Below Role Mean,5732,5745.73,587.0,10.2408
+Engineer,Above Role Mean,8575,8389.36,818.0,9.5394
+Engineer,At or Below Role Mean,5642,6902.55,575.0,10.1914
+Manager,Above Role Mean,8572,8404.62,872.0,10.1727
+Manager,At or Below Role Mean,5753,6894.94,598.0,10.3946
+Specialist,Above Role Mean,5883,6527.49,576.0,9.7909
+Specialist,At or Below Role Mean,8624,5396.82,851.0,9.8678
+Technician,Above Role Mean,8503,4897.37,872.0,10.2552
+Technician,At or Below Role Mean,5782,4027.18,557.0,9.6333

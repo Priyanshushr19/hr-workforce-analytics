@@ -1,0 +1,5 @@
+salary_quartile_label,headcount,min_salary,max_salary,avg_salary,avg_performance_score,avg_satisfaction_score,resigned_count,resignation_share_pct
+Q1,25000,3850,5250,4657.65,2.354,2.9987,2532.0,10.128
+Q2,25000,5250,6500,5852.77,2.825,2.9946,2465.0,9.86
+Q3,25000,6500,7500,6877.67,2.605,3.0009,2530.0,10.12
+Q4,25000,7500,9000,8224.75,4.198,3.0022,2483.0,9.932

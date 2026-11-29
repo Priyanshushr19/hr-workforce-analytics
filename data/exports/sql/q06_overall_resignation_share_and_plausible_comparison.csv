@@ -1,0 +1,3 @@
+cohort_scope,headcount,resigned_count,resignation_share_pct
+All Employees (Full Snapshot),100000,10010.0,10.01
+Plausible Subset Only (Flags = 0),89452,9003.0,10.0646

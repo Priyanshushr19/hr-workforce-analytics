@@ -1,0 +1,861 @@
+{
+  "raw_file": "data\\raw\\Extended_Employee_Performance_and_Productivity_Data.csv",
+  "raw_sha256": "2b1e07caf58e7678a780d428c1a8893a95d9c4a556134fd8e7368db5ed596cdb",
+  "row_count": 100000,
+  "column_count": 20,
+  "columns_and_dtypes": {
+    "Employee_ID": "int64",
+    "Department": "str",
+    "Gender": "str",
+    "Age": "int64",
+    "Job_Title": "str",
+    "Hire_Date": "str",
+    "Years_At_Company": "int64",
+    "Education_Level": "str",
+    "Performance_Score": "int64",
+    "Monthly_Salary": "float64",
+    "Work_Hours_Per_Week": "int64",
+    "Projects_Handled": "int64",
+    "Overtime_Hours": "int64",
+    "Sick_Days": "int64",
+    "Remote_Work_Frequency": "int64",
+    "Team_Size": "int64",
+    "Training_Hours": "int64",
+    "Promotions": "int64",
+    "Employee_Satisfaction_Score": "float64",
+    "Resigned": "bool"
+  },
+  "missing_summary": {
+    "Employee_ID": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "Department": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "Gender": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "Age": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "Job_Title": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "Hire_Date": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "Years_At_Company": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "Education_Level": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "Performance_Score": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "Monthly_Salary": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "Work_Hours_Per_Week": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "Projects_Handled": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "Overtime_Hours": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "Sick_Days": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "Remote_Work_Frequency": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "Team_Size": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "Training_Hours": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "Promotions": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "Employee_Satisfaction_Score": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "Resigned": {
+      "count": 0,
+      "pct": 0.0
+    }
+  },
+  "string_hygiene": {
+    "Department": {
+      "leading_or_trailing_whitespace": 0,
+      "empty_strings": 0,
+      "placeholder_tokens": 0
+    },
+    "Gender": {
+      "leading_or_trailing_whitespace": 0,
+      "empty_strings": 0,
+      "placeholder_tokens": 0
+    },
+    "Job_Title": {
+      "leading_or_trailing_whitespace": 0,
+      "empty_strings": 0,
+      "placeholder_tokens": 0
+    },
+    "Hire_Date": {
+      "leading_or_trailing_whitespace": 0,
+      "empty_strings": 0,
+      "placeholder_tokens": 0
+    },
+    "Education_Level": {
+      "leading_or_trailing_whitespace": 0,
+      "empty_strings": 0,
+      "placeholder_tokens": 0
+    }
+  },
+  "exact_row_duplicates": 0,
+  "employee_id_duplicates": 0,
+  "numeric_summary": {
+    "Employee_ID": {
+      "mean": 50000.5,
+      "std": 28867.6578,
+      "min": 1.0,
+      "q1": 25000.75,
+      "median": 50000.5,
+      "q3": 75000.25,
+      "max": 100000.0,
+      "iqr_lower": -49998.5,
+      "iqr_upper": 149999.5,
+      "iqr_outliers_low": 0,
+      "iqr_outliers_high": 0,
+      "negative_count": 0,
+      "zero_count": 0
+    },
+    "Age": {
+      "mean": 41.0294,
+      "std": 11.2441,
+      "min": 22.0,
+      "q1": 31.0,
+      "median": 41.0,
+      "q3": 51.0,
+      "max": 60.0,
+      "iqr_lower": 1.0,
+      "iqr_upper": 81.0,
+      "iqr_outliers_low": 0,
+      "iqr_outliers_high": 0,
+      "negative_count": 0,
+      "zero_count": 0
+    },
+    "Years_At_Company": {
+      "mean": 4.4761,
+      "std": 2.8693,
+      "min": 0.0,
+      "q1": 2.0,
+      "median": 4.0,
+      "q3": 7.0,
+      "max": 10.0,
+      "iqr_lower": -5.5,
+      "iqr_upper": 14.5,
+      "iqr_outliers_low": 0,
+      "iqr_outliers_high": 0,
+      "negative_count": 0,
+      "zero_count": 10083
+    },
+    "Performance_Score": {
+      "mean": 2.9954,
+      "std": 1.4147,
+      "min": 1.0,
+      "q1": 2.0,
+      "median": 3.0,
+      "q3": 4.0,
+      "max": 5.0,
+      "iqr_lower": -1.0,
+      "iqr_upper": 7.0,
+      "iqr_outliers_low": 0,
+      "iqr_outliers_high": 0,
+      "negative_count": 0,
+      "zero_count": 0
+    },
+    "Monthly_Salary": {
+      "mean": 6403.211,
+      "std": 1372.5087,
+      "min": 3850.0,
+      "q1": 5250.0,
+      "median": 6500.0,
+      "q3": 7500.0,
+      "max": 9000.0,
+      "iqr_lower": 1875.0,
+      "iqr_upper": 10875.0,
+      "iqr_outliers_low": 0,
+      "iqr_outliers_high": 0,
+      "negative_count": 0,
+      "zero_count": 0
+    },
+    "Work_Hours_Per_Week": {
+      "mean": 44.9569,
+      "std": 8.942,
+      "min": 30.0,
+      "q1": 37.0,
+      "median": 45.0,
+      "q3": 53.0,
+      "max": 60.0,
+      "iqr_lower": 13.0,
+      "iqr_upper": 77.0,
+      "iqr_outliers_low": 0,
+      "iqr_outliers_high": 0,
+      "negative_count": 0,
+      "zero_count": 0
+    },
+    "Projects_Handled": {
+      "mean": 24.4312,
+      "std": 14.4696,
+      "min": 0.0,
+      "q1": 12.0,
+      "median": 24.0,
+      "q3": 37.0,
+      "max": 49.0,
+      "iqr_lower": -25.5,
+      "iqr_upper": 74.5,
+      "iqr_outliers_low": 0,
+      "iqr_outliers_high": 0,
+      "negative_count": 0,
+      "zero_count": 1973
+    },
+    "Overtime_Hours": {
+      "mean": 14.5149,
+      "std": 8.664,
+      "min": 0.0,
+      "q1": 7.0,
+      "median": 15.0,
+      "q3": 22.0,
+      "max": 29.0,
+      "iqr_lower": -15.5,
+      "iqr_upper": 44.5,
+      "iqr_outliers_low": 0,
+      "iqr_outliers_high": 0,
+      "negative_count": 0,
+      "zero_count": 3326
+    },
+    "Sick_Days": {
+      "mean": 7.0085,
+      "std": 4.3316,
+      "min": 0.0,
+      "q1": 3.0,
+      "median": 7.0,
+      "q3": 11.0,
+      "max": 14.0,
+      "iqr_lower": -9.0,
+      "iqr_upper": 23.0,
+      "iqr_outliers_low": 0,
+      "iqr_outliers_high": 0,
+      "negative_count": 0,
+      "zero_count": 6715
+    },
+    "Remote_Work_Frequency": {
+      "mean": 50.0905,
+      "std": 35.3512,
+      "min": 0.0,
+      "q1": 25.0,
+      "median": 50.0,
+      "q3": 75.0,
+      "max": 100.0,
+      "iqr_lower": -50.0,
+      "iqr_upper": 150.0,
+      "iqr_outliers_low": 0,
+      "iqr_outliers_high": 0,
+      "negative_count": 0,
+      "zero_count": 19837
+    },
+    "Team_Size": {
+      "mean": 10.0136,
+      "std": 5.4954,
+      "min": 1.0,
+      "q1": 5.0,
+      "median": 10.0,
+      "q3": 15.0,
+      "max": 19.0,
+      "iqr_lower": -10.0,
+      "iqr_upper": 30.0,
+      "iqr_outliers_low": 0,
+      "iqr_outliers_high": 0,
+      "negative_count": 0,
+      "zero_count": 0
+    },
+    "Training_Hours": {
+      "mean": 49.5061,
+      "std": 28.8904,
+      "min": 0.0,
+      "q1": 25.0,
+      "median": 49.0,
+      "q3": 75.0,
+      "max": 99.0,
+      "iqr_lower": -50.0,
+      "iqr_upper": 150.0,
+      "iqr_outliers_low": 0,
+      "iqr_outliers_high": 0,
+      "negative_count": 0,
+      "zero_count": 1015
+    },
+    "Promotions": {
+      "mean": 0.9997,
+      "std": 0.8159,
+      "min": 0.0,
+      "q1": 0.0,
+      "median": 1.0,
+      "q3": 2.0,
+      "max": 2.0,
+      "iqr_lower": -3.0,
+      "iqr_upper": 5.0,
+      "iqr_outliers_low": 0,
+      "iqr_outliers_high": 0,
+      "negative_count": 0,
+      "zero_count": 33296
+    },
+    "Employee_Satisfaction_Score": {
+      "mean": 2.9991,
+      "std": 1.1507,
+      "min": 1.0,
+      "q1": 2.01,
+      "median": 3.0,
+      "q3": 3.99,
+      "max": 5.0,
+      "iqr_lower": -0.96,
+      "iqr_upper": 6.96,
+      "iqr_outliers_low": 0,
+      "iqr_outliers_high": 0,
+      "negative_count": 0,
+      "zero_count": 0
+    }
+  },
+  "consistency_checks": {
+    "hire_date_min": "2014-09-07 08:03:05.556036",
+    "hire_date_max": "2024-09-03 08:03:05.556036",
+    "hire_date_unique_time_of_day": 1,
+    "hire_date_constant_time_suffix": "08:03:05.556036",
+    "hire_date_unique_calendar_days": 3650,
+    "inferred_snapshot_date": "2024-09-04 08:03:05.556036",
+    "tenure_formula_exact_matches": 100000,
+    "salary_formula_exact_matches": 100000,
+    "implied_age_at_hire_min": 12,
+    "implied_age_at_hire_lt_18_count": 3784,
+    "implied_age_at_hire_lt_16_count": 1503,
+    "phd_with_implied_hire_age_lt_24": 838,
+    "zero_tenure_with_promotions_gt_0": 6764,
+    "weekly_hours_le_40_with_overtime_gt_0": 34605
+  },
+  "resignation_metrics": {
+    "total_records": 100000,
+    "active_count": 89990,
+    "resigned_count": 10010,
+    "overall_resignation_share_pct": 10.01,
+    "by_department": [
+      {
+        "Department": "Customer Support",
+        "headcount": 11116,
+        "active_count": 10018,
+        "resigned_count": 1098,
+        "resignation_share_pct": 9.8777
+      },
+      {
+        "Department": "Engineering",
+        "headcount": 10956,
+        "active_count": 9899,
+        "resigned_count": 1057,
+        "resignation_share_pct": 9.6477
+      },
+      {
+        "Department": "Finance",
+        "headcount": 11200,
+        "active_count": 10020,
+        "resigned_count": 1180,
+        "resignation_share_pct": 10.5357
+      },
+      {
+        "Department": "HR",
+        "headcount": 10960,
+        "active_count": 9835,
+        "resigned_count": 1125,
+        "resignation_share_pct": 10.2646
+      },
+      {
+        "Department": "IT",
+        "headcount": 11131,
+        "active_count": 10067,
+        "resigned_count": 1064,
+        "resignation_share_pct": 9.5589
+      },
+      {
+        "Department": "Legal",
+        "headcount": 11118,
+        "active_count": 9982,
+        "resigned_count": 1136,
+        "resignation_share_pct": 10.2177
+      },
+      {
+        "Department": "Marketing",
+        "headcount": 11216,
+        "active_count": 10091,
+        "resigned_count": 1125,
+        "resignation_share_pct": 10.0303
+      },
+      {
+        "Department": "Operations",
+        "headcount": 11181,
+        "active_count": 10060,
+        "resigned_count": 1121,
+        "resignation_share_pct": 10.0259
+      },
+      {
+        "Department": "Sales",
+        "headcount": 11122,
+        "active_count": 10018,
+        "resigned_count": 1104,
+        "resignation_share_pct": 9.9263
+      }
+    ],
+    "by_job_title": [
+      {
+        "Job_Title": "Analyst",
+        "headcount": 14261,
+        "active_count": 12811,
+        "resigned_count": 1450,
+        "resignation_share_pct": 10.1676
+      },
+      {
+        "Job_Title": "Consultant",
+        "headcount": 14210,
+        "active_count": 12780,
+        "resigned_count": 1430,
+        "resignation_share_pct": 10.0633
+      },
+      {
+        "Job_Title": "Developer",
+        "headcount": 14195,
+        "active_count": 12784,
+        "resigned_count": 1411,
+        "resignation_share_pct": 9.9401
+      },
+      {
+        "Job_Title": "Engineer",
+        "headcount": 14217,
+        "active_count": 12824,
+        "resigned_count": 1393,
+        "resignation_share_pct": 9.7981
+      },
+      {
+        "Job_Title": "Manager",
+        "headcount": 14325,
+        "active_count": 12855,
+        "resigned_count": 1470,
+        "resignation_share_pct": 10.2618
+      },
+      {
+        "Job_Title": "Specialist",
+        "headcount": 14507,
+        "active_count": 13080,
+        "resigned_count": 1427,
+        "resignation_share_pct": 9.8366
+      },
+      {
+        "Job_Title": "Technician",
+        "headcount": 14285,
+        "active_count": 12856,
+        "resigned_count": 1429,
+        "resignation_share_pct": 10.0035
+      }
+    ],
+    "by_hire_year": [
+      {
+        "Hire_Year": "2014",
+        "headcount": 3097,
+        "active_count": 2783,
+        "resigned_count": 314,
+        "resignation_share_pct": 10.1388
+      },
+      {
+        "Hire_Year": "2015",
+        "headcount": 9886,
+        "active_count": 8926,
+        "resigned_count": 960,
+        "resignation_share_pct": 9.7107
+      },
+      {
+        "Hire_Year": "2016",
+        "headcount": 9874,
+        "active_count": 8816,
+        "resigned_count": 1058,
+        "resignation_share_pct": 10.715
+      },
+      {
+        "Hire_Year": "2017",
+        "headcount": 10004,
+        "active_count": 9028,
+        "resigned_count": 976,
+        "resignation_share_pct": 9.7561
+      },
+      {
+        "Hire_Year": "2018",
+        "headcount": 10005,
+        "active_count": 9038,
+        "resigned_count": 967,
+        "resignation_share_pct": 9.6652
+      },
+      {
+        "Hire_Year": "2019",
+        "headcount": 9936,
+        "active_count": 8926,
+        "resigned_count": 1010,
+        "resignation_share_pct": 10.1651
+      },
+      {
+        "Hire_Year": "2020",
+        "headcount": 10096,
+        "active_count": 9104,
+        "resigned_count": 992,
+        "resignation_share_pct": 9.8257
+      },
+      {
+        "Hire_Year": "2021",
+        "headcount": 10094,
+        "active_count": 9083,
+        "resigned_count": 1011,
+        "resignation_share_pct": 10.0159
+      },
+      {
+        "Hire_Year": "2022",
+        "headcount": 10145,
+        "active_count": 9148,
+        "resigned_count": 997,
+        "resignation_share_pct": 9.8275
+      },
+      {
+        "Hire_Year": "2023",
+        "headcount": 9973,
+        "active_count": 8930,
+        "resigned_count": 1043,
+        "resignation_share_pct": 10.4582
+      },
+      {
+        "Hire_Year": "2024",
+        "headcount": 6890,
+        "active_count": 6208,
+        "resigned_count": 682,
+        "resignation_share_pct": 9.8984
+      }
+    ],
+    "chi2_tests_vs_resigned": {
+      "Department": {
+        "chi2": 9.1795,
+        "dof": 8,
+        "p_value": 0.3274
+      },
+      "Gender": {
+        "chi2": 0.3196,
+        "dof": 2,
+        "p_value": 0.8523
+      },
+      "Job_Title": {
+        "chi2": 2.7163,
+        "dof": 6,
+        "p_value": 0.8435
+      },
+      "Education_Level": {
+        "chi2": 0.5541,
+        "dof": 3,
+        "p_value": 0.9068
+      },
+      "Performance_Score": {
+        "chi2": 3.1946,
+        "dof": 4,
+        "p_value": 0.5258
+      },
+      "Remote_Work_Frequency": {
+        "chi2": 8.545,
+        "dof": 4,
+        "p_value": 0.0735
+      },
+      "Promotions": {
+        "chi2": 0.063,
+        "dof": 2,
+        "p_value": 0.969
+      },
+      "Years_At_Company": {
+        "chi2": 12.9153,
+        "dof": 10,
+        "p_value": 0.2284
+      }
+    },
+    "numeric_comparisons_by_resigned": {
+      "Age": {
+        "active_mean": 41.0162,
+        "resigned_mean": 41.1481,
+        "active_median": 41.0,
+        "resigned_median": 41.0,
+        "mean_diff_resigned_minus_active": 0.1318,
+        "welch_t": 1.1176,
+        "p_value": 0.2638
+      },
+      "Years_At_Company": {
+        "active_mean": 4.4753,
+        "resigned_mean": 4.4828,
+        "active_median": 4.0,
+        "resigned_median": 4.0,
+        "mean_diff_resigned_minus_active": 0.0075,
+        "welch_t": 0.2478,
+        "p_value": 0.8043
+      },
+      "Performance_Score": {
+        "active_mean": 2.9967,
+        "resigned_mean": 2.9839,
+        "active_median": 3.0,
+        "resigned_median": 3.0,
+        "mean_diff_resigned_minus_active": -0.0128,
+        "welch_t": -0.861,
+        "p_value": 0.3892
+      },
+      "Monthly_Salary": {
+        "active_mean": 6403.9088,
+        "resigned_mean": 6396.9381,
+        "active_median": 6500.0,
+        "resigned_median": 6500.0,
+        "mean_diff_resigned_minus_active": -6.9707,
+        "welch_t": -0.4832,
+        "p_value": 0.629
+      },
+      "Work_Hours_Per_Week": {
+        "active_mean": 44.9565,
+        "resigned_mean": 44.9608,
+        "active_median": 45.0,
+        "resigned_median": 45.0,
+        "mean_diff_resigned_minus_active": 0.0043,
+        "welch_t": 0.0457,
+        "p_value": 0.9636
+      },
+      "Projects_Handled": {
+        "active_mean": 24.4394,
+        "resigned_mean": 24.3568,
+        "active_median": 24.0,
+        "resigned_median": 24.0,
+        "mean_diff_resigned_minus_active": -0.0826,
+        "welch_t": -0.5437,
+        "p_value": 0.5867
+      },
+      "Overtime_Hours": {
+        "active_mean": 14.508,
+        "resigned_mean": 14.5768,
+        "active_median": 14.0,
+        "resigned_median": 15.0,
+        "mean_diff_resigned_minus_active": 0.0688,
+        "welch_t": 0.7536,
+        "p_value": 0.4511
+      },
+      "Sick_Days": {
+        "active_mean": 7.0061,
+        "resigned_mean": 7.0308,
+        "active_median": 7.0,
+        "resigned_median": 7.0,
+        "mean_diff_resigned_minus_active": 0.0247,
+        "welch_t": 0.5383,
+        "p_value": 0.5903
+      },
+      "Remote_Work_Frequency": {
+        "active_mean": 50.0056,
+        "resigned_mean": 50.8541,
+        "active_median": 50.0,
+        "resigned_median": 50.0,
+        "mean_diff_resigned_minus_active": 0.8486,
+        "welch_t": 2.29,
+        "p_value": 0.022
+      },
+      "Team_Size": {
+        "active_mean": 10.0153,
+        "resigned_mean": 9.9982,
+        "active_median": 10.0,
+        "resigned_median": 10.0,
+        "mean_diff_resigned_minus_active": -0.0171,
+        "welch_t": -0.2957,
+        "p_value": 0.7675
+      },
+      "Training_Hours": {
+        "active_mean": 49.4948,
+        "resigned_mean": 49.6076,
+        "active_median": 49.0,
+        "resigned_median": 50.0,
+        "mean_diff_resigned_minus_active": 0.1128,
+        "welch_t": 0.3722,
+        "p_value": 0.7098
+      },
+      "Promotions": {
+        "active_mean": 0.9999,
+        "resigned_mean": 0.9979,
+        "active_median": 1.0,
+        "resigned_median": 1.0,
+        "mean_diff_resigned_minus_active": -0.002,
+        "welch_t": -0.2349,
+        "p_value": 0.8143
+      },
+      "Employee_Satisfaction_Score": {
+        "active_mean": 3.0002,
+        "resigned_mean": 2.9893,
+        "active_median": 3.0,
+        "resigned_median": 2.99,
+        "mean_diff_resigned_minus_active": -0.0108,
+        "welch_t": -0.8958,
+        "p_value": 0.3704
+      }
+    }
+  },
+  "salary_comparisons": {
+    "by_job_title": [
+      {
+        "Job_Title": "Analyst",
+        "count": 14261,
+        "mean": 5195.82,
+        "median": 5200.0,
+        "min": 4400.0,
+        "max": 6000.0,
+        "std": 564.39
+      },
+      {
+        "Job_Title": "Consultant",
+        "count": 14210,
+        "mean": 7152.09,
+        "median": 7150.0,
+        "min": 6050.0,
+        "max": 8250.0,
+        "std": 782.18
+      },
+      {
+        "Job_Title": "Developer",
+        "count": 14195,
+        "mean": 6490.14,
+        "median": 6500.0,
+        "min": 5500.0,
+        "max": 7500.0,
+        "std": 707.26
+      },
+      {
+        "Job_Title": "Engineer",
+        "count": 14217,
+        "mean": 7799.32,
+        "median": 7800.0,
+        "min": 6600.0,
+        "max": 9000.0,
+        "std": 842.75
+      },
+      {
+        "Job_Title": "Manager",
+        "count": 14325,
+        "mean": 7798.32,
+        "median": 7800.0,
+        "min": 6600.0,
+        "max": 9000.0,
+        "std": 852.57
+      },
+      {
+        "Job_Title": "Specialist",
+        "count": 14507,
+        "mean": 5855.34,
+        "median": 5850.0,
+        "min": 4950.0,
+        "max": 6750.0,
+        "std": 639.18
+      },
+      {
+        "Job_Title": "Technician",
+        "count": 14285,
+        "mean": 4545.15,
+        "median": 4550.0,
+        "min": 3850.0,
+        "max": 5250.0,
+        "std": 493.27
+      }
+    ],
+    "by_department": [
+      {
+        "Department": "Customer Support",
+        "count": 11116,
+        "mean": 6403.88,
+        "median": 6500.0,
+        "std": 1371.62
+      },
+      {
+        "Department": "Engineering",
+        "count": 10956,
+        "mean": 6417.25,
+        "median": 6500.0,
+        "std": 1365.2
+      },
+      {
+        "Department": "Finance",
+        "count": 11200,
+        "mean": 6398.58,
+        "median": 6500.0,
+        "std": 1364.24
+      },
+      {
+        "Department": "HR",
+        "count": 10960,
+        "mean": 6400.36,
+        "median": 6500.0,
+        "std": 1369.48
+      },
+      {
+        "Department": "IT",
+        "count": 11131,
+        "mean": 6414.6,
+        "median": 6500.0,
+        "std": 1378.18
+      },
+      {
+        "Department": "Legal",
+        "count": 11118,
+        "mean": 6391.28,
+        "median": 6500.0,
+        "std": 1375.83
+      },
+      {
+        "Department": "Marketing",
+        "count": 11216,
+        "mean": 6377.86,
+        "median": 6500.0,
+        "std": 1382.82
+      },
+      {
+        "Department": "Operations",
+        "count": 11181,
+        "mean": 6412.31,
+        "median": 6500.0,
+        "std": 1379.73
+      },
+      {
+        "Department": "Sales",
+        "count": 11122,
+        "mean": 6413.15,
+        "median": 6500.0,
+        "std": 1365.13
+      }
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+tenure_band,headcount,workforce_share_pct,avg_age,avg_monthly_salary,resigned_count,resignation_share_pct
+0-1 yrs (Early),20101,20.1,41.06,6395.88,2033.0,10.1139
+2-4 yrs (Mid),30310,30.31,41.04,6410.24,3021.0,9.967
+5-7 yrs (Experienced),29852,29.85,40.95,6404.43,2944.0,9.862
+8-10 yrs (Senior),19737,19.74,41.11,6398.05,2012.0,10.1941

@@ -1,0 +1,64 @@
+department,job_title,cell_headcount,cell_resigned,cell_resignation_share_pct,dept_resignation_share_pct,diff_vs_dept_pp
+Customer Support,Analyst,1582,167.0,10.56,9.88,0.68
+Customer Support,Consultant,1558,166.0,10.65,9.88,0.77
+Customer Support,Developer,1620,155.0,9.57,9.88,-0.31
+Customer Support,Engineer,1570,151.0,9.62,9.88,-0.26
+Customer Support,Manager,1585,145.0,9.15,9.88,-0.73
+Customer Support,Specialist,1630,151.0,9.26,9.88,-0.62
+Customer Support,Technician,1571,163.0,10.38,9.88,0.5
+Engineering,Analyst,1567,169.0,10.78,9.65,1.13
+Engineering,Consultant,1518,132.0,8.7,9.65,-0.95
+Engineering,Developer,1586,126.0,7.94,9.65,-1.71
+Engineering,Engineer,1566,146.0,9.32,9.65,-0.33
+Engineering,Manager,1557,158.0,10.15,9.65,0.5
+Engineering,Specialist,1654,184.0,11.12,9.65,1.47
+Engineering,Technician,1508,142.0,9.42,9.65,-0.23
+Finance,Analyst,1569,159.0,10.13,10.54,-0.41
+Finance,Consultant,1640,169.0,10.3,10.54,-0.24
+Finance,Developer,1593,190.0,11.93,10.54,1.39
+Finance,Engineer,1561,176.0,11.27,10.54,0.73
+Finance,Manager,1614,164.0,10.16,10.54,-0.38
+Finance,Specialist,1620,169.0,10.43,10.54,-0.11
+Finance,Technician,1603,153.0,9.54,10.54,-1.0
+HR,Analyst,1555,153.0,9.84,10.26,-0.42
+HR,Consultant,1574,164.0,10.42,10.26,0.16
+HR,Developer,1596,179.0,11.22,10.26,0.96
+HR,Engineer,1537,163.0,10.61,10.26,0.35
+HR,Manager,1568,142.0,9.06,10.26,-1.2
+HR,Specialist,1531,148.0,9.67,10.26,-0.59
+HR,Technician,1599,176.0,11.01,10.26,0.75
+IT,Analyst,1612,171.0,10.61,9.56,1.05
+IT,Consultant,1597,148.0,9.27,9.56,-0.29
+IT,Developer,1533,141.0,9.2,9.56,-0.36
+IT,Engineer,1559,141.0,9.04,9.56,-0.52
+IT,Manager,1656,171.0,10.33,9.56,0.77
+IT,Specialist,1621,149.0,9.19,9.56,-0.37
+IT,Technician,1553,143.0,9.21,9.56,-0.35
+Legal,Analyst,1623,170.0,10.47,10.22,0.25
+Legal,Consultant,1594,162.0,10.16,10.22,-0.06
+Legal,Developer,1571,157.0,9.99,10.22,-0.23
+Legal,Engineer,1552,160.0,10.31,10.22,0.09
+Legal,Manager,1590,170.0,10.69,10.22,0.47
+Legal,Specialist,1605,167.0,10.4,10.22,0.18
+Legal,Technician,1583,150.0,9.48,10.22,-0.74
+Marketing,Analyst,1648,172.0,10.44,10.03,0.41
+Marketing,Consultant,1552,163.0,10.5,10.03,0.47
+Marketing,Developer,1512,149.0,9.85,10.03,-0.18
+Marketing,Engineer,1637,152.0,9.29,10.03,-0.74
+Marketing,Manager,1581,171.0,10.82,10.03,0.79
+Marketing,Specialist,1604,160.0,9.98,10.03,-0.05
+Marketing,Technician,1682,158.0,9.39,10.03,-0.64
+Operations,Analyst,1565,158.0,10.1,10.03,0.07
+Operations,Consultant,1590,181.0,11.38,10.03,1.35
+Operations,Developer,1540,156.0,10.13,10.03,0.1
+Operations,Engineer,1633,144.0,8.82,10.03,-1.21
+Operations,Manager,1607,162.0,10.08,10.03,0.05
+Operations,Specialist,1611,137.0,8.5,10.03,-1.53
+Operations,Technician,1635,183.0,11.19,10.03,1.16
+Sales,Analyst,1540,131.0,8.51,9.93,-1.42
+Sales,Consultant,1587,145.0,9.14,9.93,-0.79
+Sales,Developer,1644,158.0,9.61,9.93,-0.32
+Sales,Engineer,1602,160.0,9.99,9.93,0.06
+Sales,Manager,1567,187.0,11.93,9.93,2.0
+Sales,Specialist,1631,162.0,9.93,9.93,0.0
+Sales,Technician,1551,161.0,10.38,9.93,0.45
